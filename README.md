@@ -94,27 +94,45 @@ Founded in 2021 with Kemal Tamer. Car Studio AI turns the car photos dealers tak
 
 ---
 
-### 🛠️ Focus Areas
+### 🧠 Focus Areas
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Computer_Vision-2563EB?style=flat-square" alt="Computer Vision"/>
-  <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square" alt="Generative AI"/>
-  <img src="https://img.shields.io/badge/Automotive_Retail-0B1220?style=flat-square" alt="Automotive Retail"/>
-  <img src="https://img.shields.io/badge/SaaS-10B981?style=flat-square" alt="SaaS"/>
-  <img src="https://img.shields.io/badge/Electrical_%26_Electronics_Eng.-F59E0B?style=flat-square" alt="EEE"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/AI_for_Automotive_Retail-2563EB?style=flat-square" alt="AI for Automotive Retail"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-0B1220?style=flat-square" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/Bootstrapped_Growth-10B981?style=flat-square" alt="Bootstrapped Growth"/>
+  <img src="https://img.shields.io/badge/Global_B2B_SaaS-7C3AED?style=flat-square" alt="Global B2B SaaS"/>
+  <img src="https://img.shields.io/badge/Venture_Building-F59E0B?style=flat-square" alt="Venture Building"/>
+  <img src="https://img.shields.io/badge/Mentorship-EC4899?style=flat-square" alt="Mentorship"/>
 </p>
 
 ---
 
-### 📊 GitHub Stats
+### 📈 Car Studio AI at a Glance
+
+<table align="center">
+  <tr>
+    <td align="center" width="170"><h2>2021</h2><sub>Founded</sub></td>
+    <td align="center" width="170"><h2>1000+</h2><sub>Dealers served</sub></td>
+    <td align="center" width="170"><h2>56</h2><sub>Countries</sub></td>
+    <td align="center" width="170"><h2>$0</h2><sub>Outside funding raised</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Trusted by brands such as Ford · BMW · Toyota · Mercedes-Benz · Stellantis · Hyundai · Nissan</sub></p>
+
+---
+
+### 💬 Talk to Me About
+
+- 🚗 How AI is changing the way cars are photographed, listed and sold
+- 🌍 Growing a B2B product across 56 countries without outside funding
+- 🧪 Early-stage venture building, from Tamer Capital to Applikus Startup Studio
+- 🎤 Speaking invitations, panels and podcasts on automotive retail and AI
+- 🌱 Mentorship for young founders, especially engineering students
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aeozturkmen&theme=github_dark" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aeozturkmen&hide_border=true&background=0D1117&stroke=2563EB&ring=2563EB&fire=60A5FA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=2563EB&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
+  <a href="mailto:ahmeterenozturkmen@gmail.com"><img src="https://img.shields.io/badge/Get_in_touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch"/></a>
+  <a href="https://www.linkedin.com/in/ozturkmen/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 </p>
 
 ---
